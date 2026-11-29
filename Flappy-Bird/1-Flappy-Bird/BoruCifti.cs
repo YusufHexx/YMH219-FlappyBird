@@ -12,12 +12,14 @@ namespace _1_Flappy_Bird
 
         private readonly int _baslangicX;
         private readonly int _boslukMiktari;
+        private readonly int _zeminUstSiniri;
         private static readonly Random _rastgele = new Random();
 
-        public BoruCifti(PictureBox ustBoru, PictureBox altBoru, int baslangicX = 800, int boslukMiktari = 150)
+        public BoruCifti(PictureBox ustBoru, PictureBox altBoru, int zeminUstSiniri, int baslangicX = 800, int boslukMiktari = 210)
         {
             UstBoru = ustBoru;
             AltBoru = altBoru;
+            _zeminUstSiniri = zeminUstSiniri;
             _baslangicX = baslangicX;
             _boslukMiktari = boslukMiktari;
         }
@@ -39,9 +41,18 @@ namespace _1_Flappy_Bird
             AltBoru.Left = xKonumu;
             PuanAlindiMi = false;
 
-            int ustBoruAltSiniri = _rastgele.Next(80, 260);
-            UstBoru.Top = ustBoruAltSiniri - UstBoru.Height;
-            AltBoru.Top = ustBoruAltSiniri + _boslukMiktari;
+            int minimumUstSinir = 50;
+            int maksimumUstSinir = Math.Max(minimumUstSinir + 20, _zeminUstSiniri - _boslukMiktari - 50);
+
+            int boslukBaslangicY = _rastgele.Next(minimumUstSinir, maksimumUstSinir);
+
+            // Üst boru her zaman en tepeden (0) başlar ve boşluğa kadar uzanır
+            UstBoru.Top = 0;
+            UstBoru.Height = boslukBaslangicY;
+
+            // Alt boru boşluğun bittiği yerden başlar ve zeminin içine kadar uzanır
+            AltBoru.Top = boslukBaslangicY + _boslukMiktari;
+            AltBoru.Height = (_zeminUstSiniri - AltBoru.Top) + 20;
         }
     }
 }

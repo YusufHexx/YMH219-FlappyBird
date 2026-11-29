@@ -36,6 +36,9 @@
             pipeTop = new PictureBox();
             flappyBird = new PictureBox();
             gameTimer = new System.Windows.Forms.Timer(components);
+            highScoreText = new Label();
+            gameOverText = new Label();
+            restartText = new Label();
             ((System.ComponentModel.ISupportInitialize)pipeBottom).BeginInit();
             ((System.ComponentModel.ISupportInitialize)ground).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pipeTop).BeginInit();
@@ -45,7 +48,7 @@
             // pipeBottom
             // 
             pipeBottom.Image = (Image)resources.GetObject("pipeBottom.Image");
-            pipeBottom.Location = new Point(299, 348);
+            pipeBottom.Location = new Point(299, 353);
             pipeBottom.Name = "pipeBottom";
             pipeBottom.Size = new Size(120, 243);
             pipeBottom.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -55,9 +58,9 @@
             // ground
             // 
             ground.Image = Properties.Resources.ground;
-            ground.Location = new Point(-35, 545);
+            ground.Location = new Point(-35, 575);
             ground.Name = "ground";
-            ground.Size = new Size(560, 184);
+            ground.Size = new Size(559, 154);
             ground.SizeMode = PictureBoxSizeMode.CenterImage;
             ground.TabIndex = 3;
             ground.TabStop = false;
@@ -85,6 +88,7 @@
             // 
             // flappyBird
             // 
+            flappyBird.BackColor = Color.Transparent;
             flappyBird.Image = (Image)resources.GetObject("flappyBird.Image");
             flappyBird.Location = new Point(60, 289);
             flappyBird.Name = "flappyBird";
@@ -99,18 +103,55 @@
             gameTimer.Interval = 20;
             gameTimer.Tick += gameTimerEvent;
             // 
+            // highScoreText
+            // 
+            highScoreText.AutoSize = true;
+            highScoreText.BackColor = Color.Transparent;
+            highScoreText.Location = new Point(77, 149);
+            highScoreText.Name = "highScoreText";
+            highScoreText.Size = new Size(38, 15);
+            highScoreText.TabIndex = 5;
+            highScoreText.Text = "label1";
+            // 
+            // gameOverText
+            // 
+            gameOverText.AutoSize = true;
+            gameOverText.BackColor = Color.Transparent;
+            gameOverText.Location = new Point(72, 196);
+            gameOverText.Name = "gameOverText";
+            gameOverText.Size = new Size(38, 15);
+            gameOverText.TabIndex = 6;
+            gameOverText.Text = "label1";
+            // 
+            // restartText
+            // 
+            restartText.AutoSize = true;
+            restartText.BackColor = Color.Transparent;
+            restartText.Location = new Point(74, 231);
+            restartText.Name = "restartText";
+            restartText.Size = new Size(38, 15);
+            restartText.TabIndex = 7;
+            restartText.Text = "label1";
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Cyan;
-            ClientSize = new Size(519, 635);
+            ClientSize = new Size(784, 621);
+            Controls.Add(restartText);
+            Controls.Add(gameOverText);
+            Controls.Add(highScoreText);
             Controls.Add(scoreText);
             Controls.Add(flappyBird);
             Controls.Add(ground);
             Controls.Add(pipeBottom);
             Controls.Add(pipeTop);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            KeyPreview = true;
+            MaximizeBox = false;
             Name = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Flappy Bird Oyunu";
             Load += Form1_Load;
             KeyDown += gamekeyisdown;
@@ -130,5 +171,8 @@
         private PictureBox pipeTop;
         private PictureBox flappyBird;
         private System.Windows.Forms.Timer gameTimer;
+        private Label highScoreText;
+        private Label gameOverText;
+        private Label restartText;
     }
 }
