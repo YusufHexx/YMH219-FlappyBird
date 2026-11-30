@@ -121,7 +121,7 @@
   <data name="pipeBottom.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAXAAAAJhCAYAAABYe+ucAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
-        DgAACw4BQL7hQQAA/7JJREFUeF7k/XeUJcl55QlGZlWl1jIyQ0e8eO9FxIsXOl5orXVkhk6ts0RqrUpC
+        DAAACwwBP0AiyAAA/7JJREFUeF7k/XeUJcl55QlGZlWl1jIyQ0e8eO9FxIsXOl5orXVkhk6ts0RqrUpC
         AwWgILqnt4dN0T3dPTsthiSA0hIoCJLT29skIUpXQRFUO727c/Y0AdS3935mnz/PqCKGQyTPds/+cY+Z
         m2tzs59dNzd3z/iP3/1Pd0xPPfd8xtPPv5Dx1g/f/lv1+ptvZLz5ozczfvDODzK+9+brS6EV333zu6u+
         99b31vzp699b8903vr8G02ts+ntv/mD199/+/gf02ruvrf7B26+veu2dN1YhvuqNH76x8o133l7x5rvv
@@ -5956,7 +5956,7 @@
   <data name="pipeTop.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAJwAAAEKCAYAAADn8DynAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
-        DgAACw4BQL7hQQAA/7JJREFUeF7s/Wd4Xcl1JgpvgMgAM4mcMw5wcHLOAA5yzokkmBCZc26yc2KTzZya
+        DAAACwwBP0AiyAAA/7JJREFUeF7s/Wd4Xcl1JgpvgMgAM4mcMw5wcHLOAA5yzokkmBCZc26yc2KTzZya
         nXNSK7SyrFZstVqtYEuy55s7HnlsBcuSk2xrfO9ofe9b+4DSjGUP3TPD5/64P9ZT++yzQ+2qt961VoVV
         moj8f/L/yR0T7c1PfuK25fVPfEz72Oc+o733vW9r3/jut7Qf/Mf/oD18+Zy9b+PoyfGds/eP7Zy9d2L3
         zMmJ3XNHKOt2Lxzr2Tp5onNq5ETXprET7RtHTnZsHDvVsXH8ZOfG8bs6NyHdPHlST8fvwrV3dU9P3tUz
@@ -7589,7 +7589,7 @@
   <data name="flappyBird.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAdwAAAFZCAYAAAAy3p6eAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAL
-        DwAACw8BkvkDpQAA/7JJREFUeF7s/Xe4XlW1xg3v9E6o6b333hsBQT2KWLAdG0hvYjuKiqiIqMcGKoIF
+        DAAACwwBP0AiyAAA/7JJREFUeF7s/Xe4XlW1xg3v9E6o6b333hsBQT2KWLAdG0hvYjuKiqiIqMcGKoIF
         6b23dBJ67yW97iR0BKSFJDt7vuM35rzXms/Kxve9vuv6/jt/3Nesq8yx1jN+a8xVnroQwv/p//R/+j/9
         n/5P/6f/P6tuzZo1dWvXrq1bvXpl3cKF8+tuv/32uvnz59ctWLDAU2nevHlehxYuXFho0aJFRf3ixYvr
         Fs63dOEir0fqxzq87yJbZsli71urO+qWLFlad8cddxSi/pmnnq7bUr+5rn7jprrNm+rrNmzYULdp06ZC

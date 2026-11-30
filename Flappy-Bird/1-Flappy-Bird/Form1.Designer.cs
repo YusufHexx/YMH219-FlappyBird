@@ -58,9 +58,9 @@
             // ground
             // 
             ground.Image = Properties.Resources.ground;
-            ground.Location = new Point(-35, 575);
+            ground.Location = new Point(-157, 577);
             ground.Name = "ground";
-            ground.Size = new Size(559, 154);
+            ground.Size = new Size(1001, 154);
             ground.SizeMode = PictureBoxSizeMode.CenterImage;
             ground.TabIndex = 3;
             ground.TabStop = false;
@@ -69,10 +69,10 @@
             // 
             scoreText.AutoSize = true;
             scoreText.BackColor = Color.Transparent;
-            scoreText.Font = new Font("Georgia", 26.25F, FontStyle.Bold, GraphicsUnit.Point, 162);
+            scoreText.Font = new Font("Segoe UI", 18F, FontStyle.Bold);
             scoreText.Location = new Point(12, 9);
             scoreText.Name = "scoreText";
-            scoreText.Size = new Size(150, 41);
+            scoreText.Size = new Size(94, 32);
             scoreText.TabIndex = 4;
             scoreText.Text = "Skor: 0";
             // 
@@ -107,38 +107,43 @@
             // 
             highScoreText.AutoSize = true;
             highScoreText.BackColor = Color.Transparent;
-            highScoreText.Location = new Point(77, 149);
+            highScoreText.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+            highScoreText.Location = new Point(12, 64);
             highScoreText.Name = "highScoreText";
-            highScoreText.Size = new Size(38, 15);
+            highScoreText.Size = new Size(122, 21);
             highScoreText.TabIndex = 5;
-            highScoreText.Text = "label1";
+            highScoreText.Text = "en yuksek skor";
             // 
             // gameOverText
             // 
             gameOverText.AutoSize = true;
             gameOverText.BackColor = Color.Transparent;
-            gameOverText.Location = new Point(72, 196);
+            gameOverText.Font = new Font("Segoe UI", 28F, FontStyle.Bold);
+            gameOverText.ForeColor = Color.DarkRed;
+            gameOverText.Location = new Point(-1, 103);
             gameOverText.Name = "gameOverText";
-            gameOverText.Size = new Size(38, 15);
+            gameOverText.Size = new Size(197, 51);
             gameOverText.TabIndex = 6;
-            gameOverText.Text = "label1";
+            gameOverText.Text = "oyun bitti";
             // 
             // restartText
             // 
             restartText.AutoSize = true;
             restartText.BackColor = Color.Transparent;
-            restartText.Location = new Point(74, 231);
+            restartText.Font = new Font("Segoe UI", 13F, FontStyle.Bold);
+            restartText.ForeColor = Color.Black;
+            restartText.Location = new Point(12, 172);
             restartText.Name = "restartText";
-            restartText.Size = new Size(38, 15);
+            restartText.Size = new Size(136, 25);
             restartText.TabIndex = 7;
-            restartText.Text = "label1";
+            restartText.Text = "yeniden baslat";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.Cyan;
-            ClientSize = new Size(784, 621);
+            ClientSize = new Size(689, 631);
             Controls.Add(restartText);
             Controls.Add(gameOverText);
             Controls.Add(highScoreText);
